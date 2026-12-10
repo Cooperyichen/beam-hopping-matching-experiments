@@ -12,3 +12,7 @@
 | Find earlier reports, theory and migration details | [History](history.md) |
 
 The [project journal](PROJECT_JOURNAL.md) is the shared append-only work record. It is not a setup guide.
+
+## Research SNS3
+
+[Build instructions, experiment settings and results](../docs/sns3.md)

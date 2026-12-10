@@ -15,3 +15,7 @@ These are historical artifacts, not results regenerated during the layout change
 The [layout manifest](../docs/validation/layout_manifest_20261125.json) maps original paths to current paths and records preservation hashes. Existing filenames retain historical stage labels for traceability. The presence of a file does not endorse its older experiment design or metric.
 
 Use `runs/` for new outputs. Do not overwrite these artifacts or treat different experiment families as one comparison. See [experiment definitions](../docs/experiments.md).
+
+## Research SNS3
+
+[Build instructions, experiment settings and results](../docs/sns3.md)

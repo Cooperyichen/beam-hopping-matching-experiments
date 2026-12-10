@@ -1,0 +1,1271 @@
+{
+  "geo12-k2": {
+    "paired_runs": [
+      {
+        "run": 1,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 85444.1,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6257814570671298,
+          "mean_of_reporting_beam_mean_app_delay_ms": 304.6334833922429,
+          "packet_weighted_mean_app_delay_ms": 289.7003010262116,
+          "packet_weighted_p95_app_delay_ms": 361.58551,
+          "received_datagram_bytes": 28948480,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 4.18601975,
+          "time_average_total_debt_bits": 2737964.776119403,
+          "median_solver_us": 3.078,
+          "cycles": 200,
+          "satellite_arrival_bits": 262231680,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 538736.8,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2238600,
+          "max_total_orbiter_llc_queue_bytes": 180710,
+          "cells_1_to_4_received_datagram_bytes": 19895808,
+          "p95_cell_max_unselected_run_ms_last_second": 240
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 87561.8,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6261183570102462,
+          "mean_of_reporting_beam_mean_app_delay_ms": 268.09660714935916,
+          "packet_weighted_mean_app_delay_ms": 268.41936964115524,
+          "packet_weighted_p95_app_delay_ms": 277.34401199999996,
+          "received_datagram_bytes": 29676032,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.9911045833333336,
+          "time_average_total_debt_bits": 95548.65671641791,
+          "median_solver_us": 3.001,
+          "cycles": 200,
+          "satellite_arrival_bits": 262231680,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 538736.8,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 0,
+          "max_total_orbiter_llc_queue_bytes": 92340,
+          "cells_1_to_4_received_datagram_bytes": 19985920,
+          "p95_cell_max_unselected_run_ms_last_second": 10
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -2117.699999999997,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.0003368999431163644,
+          "mean_of_reporting_beam_mean_app_delay_ms": 36.53687624288375,
+          "packet_weighted_mean_app_delay_ms": 21.280931385056363,
+          "packet_weighted_p95_app_delay_ms": 84.24149800000004,
+          "received_datagram_bytes": -727552,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.194915166666666,
+          "time_average_total_debt_bits": 2642416.119402985,
+          "median_solver_us": 0.07699999999999996,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2238600,
+          "max_total_orbiter_llc_queue_bytes": 88370,
+          "cells_1_to_4_received_datagram_bytes": -90112,
+          "p95_cell_max_unselected_run_ms_last_second": 230
+        }
+      },
+      {
+        "run": 2,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 98756.1,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6588293497453914,
+          "mean_of_reporting_beam_mean_app_delay_ms": 304.9910772346286,
+          "packet_weighted_mean_app_delay_ms": 291.2585311342389,
+          "packet_weighted_p95_app_delay_ms": 362.293688,
+          "received_datagram_bytes": 33430528,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.7320716666666667,
+          "time_average_total_debt_bits": 3284478.606965174,
+          "median_solver_us": 2.961,
+          "cycles": 200,
+          "satellite_arrival_bits": 305621760,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520657.6,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 4282240,
+          "max_total_orbiter_llc_queue_bytes": 206630,
+          "cells_1_to_4_received_datagram_bytes": 22045184,
+          "p95_cell_max_unselected_run_ms_last_second": 255
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 99493.5,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6659650136742195,
+          "mean_of_reporting_beam_mean_app_delay_ms": 274.7621977900145,
+          "packet_weighted_mean_app_delay_ms": 283.5952998977037,
+          "packet_weighted_p95_app_delay_ms": 406.09742,
+          "received_datagram_bytes": 33779200,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.020936916666667,
+          "time_average_total_debt_bits": 1421033.4328358208,
+          "median_solver_us": 2.88,
+          "cycles": 200,
+          "satellite_arrival_bits": 305621760,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520657.6,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2113200,
+          "max_total_orbiter_llc_queue_bytes": 179280,
+          "cells_1_to_4_received_datagram_bytes": 21756928,
+          "p95_cell_max_unselected_run_ms_last_second": 10
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -737.3999999999942,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.007135663928828029,
+          "mean_of_reporting_beam_mean_app_delay_ms": 30.22887944461411,
+          "packet_weighted_mean_app_delay_ms": 7.663231236535239,
+          "packet_weighted_p95_app_delay_ms": -43.803732000000025,
+          "received_datagram_bytes": -348672,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.7111347499999998,
+          "time_average_total_debt_bits": 1863445.1741293531,
+          "median_solver_us": 0.08099999999999996,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2169040,
+          "max_total_orbiter_llc_queue_bytes": 27350,
+          "cells_1_to_4_received_datagram_bytes": 288256,
+          "p95_cell_max_unselected_run_ms_last_second": 245
+        }
+      },
+      {
+        "run": 3,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 99603.1,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6199541700961846,
+          "mean_of_reporting_beam_mean_app_delay_ms": 308.73024266323927,
+          "packet_weighted_mean_app_delay_ms": 290.4979508819331,
+          "packet_weighted_p95_app_delay_ms": 367.360172,
+          "received_datagram_bytes": 33785856,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 4.01694525,
+          "time_average_total_debt_bits": 3225415.721393035,
+          "median_solver_us": 2.972,
+          "cycles": 200,
+          "satellite_arrival_bits": 307168320,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520013.2,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2835040,
+          "max_total_orbiter_llc_queue_bytes": 220320,
+          "cells_1_to_4_received_datagram_bytes": 23678976,
+          "p95_cell_max_unselected_run_ms_last_second": 255
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 101797.0,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6219847234729416,
+          "mean_of_reporting_beam_mean_app_delay_ms": 268.06210213700695,
+          "packet_weighted_mean_app_delay_ms": 267.8798436035984,
+          "packet_weighted_p95_app_delay_ms": 276.411136,
+          "received_datagram_bytes": 34575360,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.976901,
+          "time_average_total_debt_bits": 90663.68159203981,
+          "median_solver_us": 2.894,
+          "cycles": 200,
+          "satellite_arrival_bits": 307168320,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520013.2,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 237600,
+          "max_total_orbiter_llc_queue_bytes": 84780,
+          "cells_1_to_4_received_datagram_bytes": 23842304,
+          "p95_cell_max_unselected_run_ms_last_second": 10
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -2193.899999999994,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.0020305533767570605,
+          "mean_of_reporting_beam_mean_app_delay_ms": 40.66814052623232,
+          "packet_weighted_mean_app_delay_ms": 22.61810727833472,
+          "packet_weighted_p95_app_delay_ms": 90.94903599999998,
+          "received_datagram_bytes": -789504,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.0400442500000002,
+          "time_average_total_debt_bits": 3134752.039800995,
+          "median_solver_us": 0.07799999999999985,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2597440,
+          "max_total_orbiter_llc_queue_bytes": 135540,
+          "cells_1_to_4_received_datagram_bytes": -163328,
+          "p95_cell_max_unselected_run_ms_last_second": 245
+        }
+      },
+      {
+        "run": 4,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 87879.3,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6469870251048357,
+          "mean_of_reporting_beam_mean_app_delay_ms": 305.539984124689,
+          "packet_weighted_mean_app_delay_ms": 290.1461730589834,
+          "packet_weighted_p95_app_delay_ms": 360.079967,
+          "received_datagram_bytes": 29765120,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 4.030234916666667,
+          "time_average_total_debt_bits": 2811088.7562189056,
+          "median_solver_us": 3.192,
+          "cycles": 200,
+          "satellite_arrival_bits": 270949440,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 535104.4,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 3137160,
+          "max_total_orbiter_llc_queue_bytes": 198180,
+          "cells_1_to_4_received_datagram_bytes": 20076032,
+          "p95_cell_max_unselected_run_ms_last_second": 285
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 89745.4,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6490532637765061,
+          "mean_of_reporting_beam_mean_app_delay_ms": 268.11374126602243,
+          "packet_weighted_mean_app_delay_ms": 268.24370029353713,
+          "packet_weighted_p95_app_delay_ms": 276.59621699999997,
+          "received_datagram_bytes": 30452736,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.9842716666666669,
+          "time_average_total_debt_bits": 71685.57213930348,
+          "median_solver_us": 2.798,
+          "cycles": 200,
+          "satellite_arrival_bits": 270949440,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 535104.4,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 86400,
+          "max_total_orbiter_llc_queue_bytes": 95040,
+          "cells_1_to_4_received_datagram_bytes": 20225024,
+          "p95_cell_max_unselected_run_ms_last_second": 10
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -1866.0999999999913,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.0020662386716703285,
+          "mean_of_reporting_beam_mean_app_delay_ms": 37.42624285866657,
+          "packet_weighted_mean_app_delay_ms": 21.902472765446248,
+          "packet_weighted_p95_app_delay_ms": 83.48375000000004,
+          "received_datagram_bytes": -687616,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.0459632500000002,
+          "time_average_total_debt_bits": 2739403.184079602,
+          "median_solver_us": 0.39400000000000013,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 3050760,
+          "max_total_orbiter_llc_queue_bytes": 103140,
+          "cells_1_to_4_received_datagram_bytes": -148992,
+          "p95_cell_max_unselected_run_ms_last_second": 275
+        }
+      },
+      {
+        "run": 5,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 100297.0,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6390762893257051,
+          "mean_of_reporting_beam_mean_app_delay_ms": 308.861683596872,
+          "packet_weighted_mean_app_delay_ms": 291.37256158718674,
+          "packet_weighted_p95_app_delay_ms": 368.366359,
+          "received_datagram_bytes": 34092544,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.8199225833333332,
+          "time_average_total_debt_bits": 3294668.656716418,
+          "median_solver_us": 3.153,
+          "cycles": 200,
+          "satellite_arrival_bits": 306364800,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520348.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2903880,
+          "max_total_orbiter_llc_queue_bytes": 220860,
+          "cells_1_to_4_received_datagram_bytes": 23705600,
+          "p95_cell_max_unselected_run_ms_last_second": 300
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 102215.0,
+          "cells_with_application_reception": 12,
+          "jain_index_of_raw_cell_rates": 0.6382617526925006,
+          "mean_of_reporting_beam_mean_app_delay_ms": 268.21788998587346,
+          "packet_weighted_mean_app_delay_ms": 268.0259210877454,
+          "packet_weighted_p95_app_delay_ms": 276.12407,
+          "received_datagram_bytes": 34736128,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.9822252500000002,
+          "time_average_total_debt_bits": 83972.3383084577,
+          "median_solver_us": 3.084,
+          "cycles": 200,
+          "satellite_arrival_bits": 306364800,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 520348.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 116640,
+          "max_total_orbiter_llc_queue_bytes": 95040,
+          "cells_1_to_4_received_datagram_bytes": 23793152,
+          "p95_cell_max_unselected_run_ms_last_second": 10
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -1918.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": 0.0008145366332045212,
+          "mean_of_reporting_beam_mean_app_delay_ms": 40.64379361099856,
+          "packet_weighted_mean_app_delay_ms": 23.34664049944132,
+          "packet_weighted_p95_app_delay_ms": 92.24228899999997,
+          "received_datagram_bytes": -643584,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.837697333333333,
+          "time_average_total_debt_bits": 3210696.3184079602,
+          "median_solver_us": 0.06899999999999995,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 2787240,
+          "max_total_orbiter_llc_queue_bytes": 125820,
+          "cells_1_to_4_received_datagram_bytes": -87552,
+          "p95_cell_max_unselected_run_ms_last_second": 290
+        }
+      }
+    ],
+    "paired_difference_median": {
+      "sum_application_rate_kbps": -1918.0,
+      "cells_with_application_reception": 0,
+      "jain_index_of_raw_cell_rates": -0.0020305533767570605,
+      "mean_of_reporting_beam_mean_app_delay_ms": 37.42624285866657,
+      "packet_weighted_mean_app_delay_ms": 21.902472765446248,
+      "packet_weighted_p95_app_delay_ms": 84.24149800000004,
+      "received_datagram_bytes": -687616,
+      "mean_of_reporting_beam_mean_device_jitter_ms": 2.0400442500000002,
+      "time_average_total_debt_bits": 2739403.184079602,
+      "median_solver_us": 0.07799999999999985,
+      "cycles": 0,
+      "satellite_arrival_bits": 0,
+      "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+      "cycles_with_nonpositive_realized_slack": 0,
+      "final_total_debt_bits": 2597440,
+      "max_total_orbiter_llc_queue_bytes": 103140,
+      "cells_1_to_4_received_datagram_bytes": -90112,
+      "p95_cell_max_unselected_run_ms_last_second": 245
+    },
+    "paired_difference_min_max": {
+      "sum_application_rate_kbps": [
+        -2193.899999999994,
+        -737.3999999999942
+      ],
+      "cells_with_application_reception": [
+        0,
+        0
+      ],
+      "jain_index_of_raw_cell_rates": [
+        -0.007135663928828029,
+        0.0008145366332045212
+      ],
+      "mean_of_reporting_beam_mean_app_delay_ms": [
+        30.22887944461411,
+        40.66814052623232
+      ],
+      "packet_weighted_mean_app_delay_ms": [
+        7.663231236535239,
+        23.34664049944132
+      ],
+      "packet_weighted_p95_app_delay_ms": [
+        -43.803732000000025,
+        92.24228899999997
+      ],
+      "received_datagram_bytes": [
+        -789504,
+        -348672
+      ],
+      "mean_of_reporting_beam_mean_device_jitter_ms": [
+        1.7111347499999998,
+        2.194915166666666
+      ],
+      "time_average_total_debt_bits": [
+        1863445.1741293531,
+        3210696.3184079602
+      ],
+      "median_solver_us": [
+        0.06899999999999995,
+        0.39400000000000013
+      ],
+      "cycles": [
+        0,
+        0
+      ],
+      "satellite_arrival_bits": [
+        0,
+        0
+      ],
+      "empirical_mean_load_slack_bits_per_cell_cycle": [
+        0.0,
+        0.0
+      ],
+      "cycles_with_nonpositive_realized_slack": [
+        0,
+        0
+      ],
+      "final_total_debt_bits": [
+        2169040,
+        3050760
+      ],
+      "max_total_orbiter_llc_queue_bytes": [
+        27350,
+        135540
+      ],
+      "cells_1_to_4_received_datagram_bytes": [
+        -163328,
+        288256
+      ],
+      "p95_cell_max_unselected_run_ms_last_second": [
+        230,
+        290
+      ]
+    }
+  },
+  "geo72-k4": {
+    "paired_runs": [
+      {
+        "run": 1,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 296997.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.702589570066993,
+          "mean_of_reporting_beam_mean_app_delay_ms": 391.48984021069566,
+          "packet_weighted_mean_app_delay_ms": 372.8524310215475,
+          "packet_weighted_p95_app_delay_ms": 571.8308920000001,
+          "received_datagram_bytes": 101176320,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 6.030298472222222,
+          "time_average_total_debt_bits": 38882760.7960199,
+          "median_solver_us": 21.041,
+          "cycles": 200,
+          "satellite_arrival_bits": 985511520,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 123612.84210526316,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 42888520,
+          "max_total_orbiter_llc_queue_bytes": 670140,
+          "cells_1_to_4_received_datagram_bytes": 22104576,
+          "p95_cell_max_unselected_run_ms_last_second": 495
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 306029.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8085791724087685,
+          "mean_of_reporting_beam_mean_app_delay_ms": 277.68316158791214,
+          "packet_weighted_mean_app_delay_ms": 300.8861611395572,
+          "packet_weighted_p95_app_delay_ms": 552.735399,
+          "received_datagram_bytes": 104529920,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.6241993055555555,
+          "time_average_total_debt_bits": 17831233.83084577,
+          "median_solver_us": 7.182,
+          "cycles": 200,
+          "satellite_arrival_bits": 985511520,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 123612.84210526316,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 45020520,
+          "max_total_orbiter_llc_queue_bytes": 4221720,
+          "cells_1_to_4_received_datagram_bytes": 16964608,
+          "p95_cell_max_unselected_run_ms_last_second": 18
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -9032.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.10598960234177557,
+          "mean_of_reporting_beam_mean_app_delay_ms": 113.80667862278352,
+          "packet_weighted_mean_app_delay_ms": 71.96626988199029,
+          "packet_weighted_p95_app_delay_ms": 19.095493000000033,
+          "received_datagram_bytes": -3353600,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.406099166666667,
+          "time_average_total_debt_bits": 21051526.965174127,
+          "median_solver_us": 13.859,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": -2132000,
+          "max_total_orbiter_llc_queue_bytes": -3551580,
+          "cells_1_to_4_received_datagram_bytes": 5139968,
+          "p95_cell_max_unselected_run_ms_last_second": 477
+        }
+      },
+      {
+        "run": 2,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 294994.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8223784722087917,
+          "mean_of_reporting_beam_mean_app_delay_ms": 386.4637418214763,
+          "packet_weighted_mean_app_delay_ms": 373.4580590547041,
+          "packet_weighted_p95_app_delay_ms": 552.4872280000001,
+          "received_datagram_bytes": 100417536,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 5.935049444444444,
+          "time_average_total_debt_bits": 38992055.92039801,
+          "median_solver_us": 21.341,
+          "cycles": 200,
+          "satellite_arrival_bits": 973476000,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 133089.55789473685,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 41270480,
+          "max_total_orbiter_llc_queue_bytes": 676080,
+          "cells_1_to_4_received_datagram_bytes": 17069056,
+          "p95_cell_max_unselected_run_ms_last_second": 510
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 315773.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8399339731471711,
+          "mean_of_reporting_beam_mean_app_delay_ms": 273.2662395788401,
+          "packet_weighted_mean_app_delay_ms": 286.75337163379754,
+          "packet_weighted_p95_app_delay_ms": 445.243764,
+          "received_datagram_bytes": 107652096,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.5823080555555555,
+          "time_average_total_debt_bits": 7227684.577114427,
+          "median_solver_us": 6.899,
+          "cycles": 200,
+          "satellite_arrival_bits": 973476000,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 133089.55789473685,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 9257120,
+          "max_total_orbiter_llc_queue_bytes": 873720,
+          "cells_1_to_4_received_datagram_bytes": 16057344,
+          "p95_cell_max_unselected_run_ms_last_second": 18
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -20779.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.01755550093837943,
+          "mean_of_reporting_beam_mean_app_delay_ms": 113.19750224263618,
+          "packet_weighted_mean_app_delay_ms": 86.70468742090657,
+          "packet_weighted_p95_app_delay_ms": 107.24346400000007,
+          "received_datagram_bytes": -7234560,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.3527413888888886,
+          "time_average_total_debt_bits": 31764371.343283586,
+          "median_solver_us": 14.442,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 32013360,
+          "max_total_orbiter_llc_queue_bytes": -197640,
+          "cells_1_to_4_received_datagram_bytes": 1011712,
+          "p95_cell_max_unselected_run_ms_last_second": 492
+        }
+      },
+      {
+        "run": 3,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 301498.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8036332529183656,
+          "mean_of_reporting_beam_mean_app_delay_ms": 387.6501739879506,
+          "packet_weighted_mean_app_delay_ms": 373.687332229435,
+          "packet_weighted_p95_app_delay_ms": 551.18218,
+          "received_datagram_bytes": 102667776,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 5.969329722222222,
+          "time_average_total_debt_bits": 39853356.0199005,
+          "median_solver_us": 23.934,
+          "cycles": 200,
+          "satellite_arrival_bits": 999123840,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 128096.54736842106,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 44809240,
+          "max_total_orbiter_llc_queue_bytes": 709020,
+          "cells_1_to_4_received_datagram_bytes": 18139136,
+          "p95_cell_max_unselected_run_ms_last_second": 495
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 321876.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.835684551484477,
+          "mean_of_reporting_beam_mean_app_delay_ms": 273.20298395016613,
+          "packet_weighted_mean_app_delay_ms": 286.73243195736,
+          "packet_weighted_p95_app_delay_ms": 415.304984,
+          "received_datagram_bytes": 109700608,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.575153472222222,
+          "time_average_total_debt_bits": 8425459.303482587,
+          "median_solver_us": 7.502,
+          "cycles": 200,
+          "satellite_arrival_bits": 999123840,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 128096.54736842106,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 13397120,
+          "max_total_orbiter_llc_queue_bytes": 1110780,
+          "cells_1_to_4_received_datagram_bytes": 16546304,
+          "p95_cell_max_unselected_run_ms_last_second": 18
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -20378.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.03205129856611133,
+          "mean_of_reporting_beam_mean_app_delay_ms": 114.44719003778448,
+          "packet_weighted_mean_app_delay_ms": 86.95490027207501,
+          "packet_weighted_p95_app_delay_ms": 135.87719600000003,
+          "received_datagram_bytes": -7032832,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.3941762499999997,
+          "time_average_total_debt_bits": 31427896.716417916,
+          "median_solver_us": 16.432000000000002,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 31412120,
+          "max_total_orbiter_llc_queue_bytes": -401760,
+          "cells_1_to_4_received_datagram_bytes": 1592832,
+          "p95_cell_max_unselected_run_ms_last_second": 477
+        }
+      },
+      {
+        "run": 4,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 305749.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.6791198202994739,
+          "mean_of_reporting_beam_mean_app_delay_ms": 394.4717551590736,
+          "packet_weighted_mean_app_delay_ms": 373.3187820019438,
+          "packet_weighted_p95_app_delay_ms": 567.570644,
+          "received_datagram_bytes": 104044544,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 6.044840555555556,
+          "time_average_total_debt_bits": 40279274.82587065,
+          "median_solver_us": 24.089,
+          "cycles": 200,
+          "satellite_arrival_bits": 1011846240,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 124306.3157894737,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 43519800,
+          "max_total_orbiter_llc_queue_bytes": 698440,
+          "cells_1_to_4_received_datagram_bytes": 24111104,
+          "p95_cell_max_unselected_run_ms_last_second": 490
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 310906.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8113180161476465,
+          "mean_of_reporting_beam_mean_app_delay_ms": 282.6185000085316,
+          "packet_weighted_mean_app_delay_ms": 315.0410468087651,
+          "packet_weighted_p95_app_delay_ms": 567.272694,
+          "received_datagram_bytes": 105856512,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.6235615277777775,
+          "time_average_total_debt_bits": 30962951.44278607,
+          "median_solver_us": 7.581,
+          "cycles": 200,
+          "satellite_arrival_bits": 1011846240,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 124306.3157894737,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 58423120,
+          "max_total_orbiter_llc_queue_bytes": 5348700,
+          "cells_1_to_4_received_datagram_bytes": 17041920,
+          "p95_cell_max_unselected_run_ms_last_second": 18
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -5157.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.1321981958481726,
+          "mean_of_reporting_beam_mean_app_delay_ms": 111.853255150542,
+          "packet_weighted_mean_app_delay_ms": 58.27773519317873,
+          "packet_weighted_p95_app_delay_ms": 0.29795000000001437,
+          "received_datagram_bytes": -1811968,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.4212790277777785,
+          "time_average_total_debt_bits": 9316323.383084577,
+          "median_solver_us": 16.508,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": -14903320,
+          "max_total_orbiter_llc_queue_bytes": -4650260,
+          "cells_1_to_4_received_datagram_bytes": 7069184,
+          "p95_cell_max_unselected_run_ms_last_second": 472
+        }
+      },
+      {
+        "run": 5,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 308412.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.7692603672456035,
+          "mean_of_reporting_beam_mean_app_delay_ms": 390.42273072933403,
+          "packet_weighted_mean_app_delay_ms": 373.73644945101995,
+          "packet_weighted_p95_app_delay_ms": 554.271277,
+          "received_datagram_bytes": 104866816,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 5.913039583333333,
+          "time_average_total_debt_bits": 40419701.89054726,
+          "median_solver_us": 24.8,
+          "cycles": 200,
+          "satellite_arrival_bits": 1015202880,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 124799.7052631579,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 41399240,
+          "max_total_orbiter_llc_queue_bytes": 677920,
+          "cells_1_to_4_received_datagram_bytes": 19993088,
+          "p95_cell_max_unselected_run_ms_last_second": 555
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 323539.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.8265125959825731,
+          "mean_of_reporting_beam_mean_app_delay_ms": 279.81574418727786,
+          "packet_weighted_mean_app_delay_ms": 305.2977034315849,
+          "packet_weighted_p95_app_delay_ms": 550.2930110000001,
+          "received_datagram_bytes": 110291456,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.6251654166666665,
+          "time_average_total_debt_bits": 17203843.78109453,
+          "median_solver_us": 7.315,
+          "cycles": 200,
+          "satellite_arrival_bits": 1015202880,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 124799.7052631579,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 24413000,
+          "max_total_orbiter_llc_queue_bytes": 2283120,
+          "cells_1_to_4_received_datagram_bytes": 17013760,
+          "p95_cell_max_unselected_run_ms_last_second": 18
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -15127.0,
+          "cells_with_application_reception": 0,
+          "jain_index_of_raw_cell_rates": -0.05725222873696956,
+          "mean_of_reporting_beam_mean_app_delay_ms": 110.60698654205618,
+          "packet_weighted_mean_app_delay_ms": 68.43874601943503,
+          "packet_weighted_p95_app_delay_ms": 3.9782659999999623,
+          "received_datagram_bytes": -5424640,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 2.2878741666666667,
+          "time_average_total_debt_bits": 23215858.109452732,
+          "median_solver_us": 17.485,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 16986240,
+          "max_total_orbiter_llc_queue_bytes": -1605200,
+          "cells_1_to_4_received_datagram_bytes": 2979328,
+          "p95_cell_max_unselected_run_ms_last_second": 537
+        }
+      }
+    ],
+    "paired_difference_median": {
+      "sum_application_rate_kbps": -15127.0,
+      "cells_with_application_reception": 0,
+      "jain_index_of_raw_cell_rates": -0.05725222873696956,
+      "mean_of_reporting_beam_mean_app_delay_ms": 113.19750224263618,
+      "packet_weighted_mean_app_delay_ms": 71.96626988199029,
+      "packet_weighted_p95_app_delay_ms": 19.095493000000033,
+      "received_datagram_bytes": -5424640,
+      "mean_of_reporting_beam_mean_device_jitter_ms": 2.3941762499999997,
+      "time_average_total_debt_bits": 23215858.109452732,
+      "median_solver_us": 16.432000000000002,
+      "cycles": 0,
+      "satellite_arrival_bits": 0,
+      "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+      "cycles_with_nonpositive_realized_slack": 0,
+      "final_total_debt_bits": 16986240,
+      "max_total_orbiter_llc_queue_bytes": -1605200,
+      "cells_1_to_4_received_datagram_bytes": 2979328,
+      "p95_cell_max_unselected_run_ms_last_second": 477
+    },
+    "paired_difference_min_max": {
+      "sum_application_rate_kbps": [
+        -20779.0,
+        -5157.0
+      ],
+      "cells_with_application_reception": [
+        0,
+        0
+      ],
+      "jain_index_of_raw_cell_rates": [
+        -0.1321981958481726,
+        -0.01755550093837943
+      ],
+      "mean_of_reporting_beam_mean_app_delay_ms": [
+        110.60698654205618,
+        114.44719003778448
+      ],
+      "packet_weighted_mean_app_delay_ms": [
+        58.27773519317873,
+        86.95490027207501
+      ],
+      "packet_weighted_p95_app_delay_ms": [
+        0.29795000000001437,
+        135.87719600000003
+      ],
+      "received_datagram_bytes": [
+        -7234560,
+        -1811968
+      ],
+      "mean_of_reporting_beam_mean_device_jitter_ms": [
+        2.2878741666666667,
+        2.4212790277777785
+      ],
+      "time_average_total_debt_bits": [
+        9316323.383084577,
+        31764371.343283586
+      ],
+      "median_solver_us": [
+        13.859,
+        17.485
+      ],
+      "cycles": [
+        0,
+        0
+      ],
+      "satellite_arrival_bits": [
+        0,
+        0
+      ],
+      "empirical_mean_load_slack_bits_per_cell_cycle": [
+        0.0,
+        0.0
+      ],
+      "cycles_with_nonpositive_realized_slack": [
+        0,
+        0
+      ],
+      "final_total_debt_bits": [
+        -14903320,
+        32013360
+      ],
+      "max_total_orbiter_llc_queue_bytes": [
+        -4650260,
+        -197640
+      ],
+      "cells_1_to_4_received_datagram_bytes": [
+        1011712,
+        7069184
+      ],
+      "p95_cell_max_unselected_run_ms_last_second": [
+        472,
+        537
+      ]
+    }
+  },
+  "geo72-k2-stress": {
+    "paired_runs": [
+      {
+        "run": 1,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 388699.0,
+          "cells_with_application_reception": 67,
+          "jain_index_of_raw_cell_rates": 0.36498952147522323,
+          "mean_of_reporting_beam_mean_app_delay_ms": 669.45869472844,
+          "packet_weighted_mean_app_delay_ms": 643.7870401811044,
+          "packet_weighted_p95_app_delay_ms": 1055.541804,
+          "received_datagram_bytes": 59476480,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.736443552238806,
+          "time_average_total_debt_bits": 782504053.4653466,
+          "median_solver_us": 7.28,
+          "cycles": 100,
+          "satellite_arrival_bits": 2397551040,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -224993.2,
+          "cycles_with_nonpositive_realized_slack": 91,
+          "final_total_debt_bits": 1721529840,
+          "max_total_orbiter_llc_queue_bytes": 176150920,
+          "cells_1_to_4_received_datagram_bytes": 3029504,
+          "p95_cell_max_unselected_run_ms_last_second": 1000
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 443440.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.9981104138376391,
+          "mean_of_reporting_beam_mean_app_delay_ms": 667.3830539345884,
+          "packet_weighted_mean_app_delay_ms": 666.816154840586,
+          "packet_weighted_p95_app_delay_ms": 960.4249689999999,
+          "received_datagram_bytes": 68407296,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.7080587499999997,
+          "time_average_total_debt_bits": 758685072.8712871,
+          "median_solver_us": 2.855,
+          "cycles": 100,
+          "satellite_arrival_bits": 2397551040,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -224993.2,
+          "cycles_with_nonpositive_realized_slack": 91,
+          "final_total_debt_bits": 1694319840,
+          "max_total_orbiter_llc_queue_bytes": 172842660,
+          "cells_1_to_4_received_datagram_bytes": 3669504,
+          "p95_cell_max_unselected_run_ms_last_second": 38
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -54741.0,
+          "cells_with_application_reception": -5,
+          "jain_index_of_raw_cell_rates": -0.6331208923624159,
+          "mean_of_reporting_beam_mean_app_delay_ms": 2.075640793851676,
+          "packet_weighted_mean_app_delay_ms": -23.029114659481593,
+          "packet_weighted_p95_app_delay_ms": 95.11683500000004,
+          "received_datagram_bytes": -8930816,
+          "mean_of_reporting_beam_mean_device_jitter_ms": -1.9716151977611938,
+          "time_average_total_debt_bits": 23818980.594059467,
+          "median_solver_us": 4.425000000000001,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 27210000,
+          "max_total_orbiter_llc_queue_bytes": 3308260,
+          "cells_1_to_4_received_datagram_bytes": -640000,
+          "p95_cell_max_unselected_run_ms_last_second": 962
+        }
+      },
+      {
+        "run": 2,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 391648.0,
+          "cells_with_application_reception": 66,
+          "jain_index_of_raw_cell_rates": 0.327218240871003,
+          "mean_of_reporting_beam_mean_app_delay_ms": 689.0510544272688,
+          "packet_weighted_mean_app_delay_ms": 650.3594944619222,
+          "packet_weighted_p95_app_delay_ms": 1077.890732,
+          "received_datagram_bytes": 59942912,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.7938919636363635,
+          "time_average_total_debt_bits": 826386188.910891,
+          "median_solver_us": 7.29,
+          "cycles": 100,
+          "satellite_arrival_bits": 2494245600,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -238423.00000000003,
+          "cycles_with_nonpositive_realized_slack": 91,
+          "final_total_debt_bits": 1818716600,
+          "max_total_orbiter_llc_queue_bytes": 186538780,
+          "cells_1_to_4_received_datagram_bytes": 1418240,
+          "p95_cell_max_unselected_run_ms_last_second": 1000
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 443692.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.9980930142131044,
+          "mean_of_reporting_beam_mean_app_delay_ms": 670.6660556362594,
+          "packet_weighted_mean_app_delay_ms": 670.147160173329,
+          "packet_weighted_p95_app_delay_ms": 962.799636,
+          "received_datagram_bytes": 68344832,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.7282333333333333,
+          "time_average_total_debt_bits": 801676087.5247525,
+          "median_solver_us": 2.683,
+          "cycles": 100,
+          "satellite_arrival_bits": 2494245600,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -238423.00000000003,
+          "cycles_with_nonpositive_realized_slack": 91,
+          "final_total_debt_bits": 1790448480,
+          "max_total_orbiter_llc_queue_bytes": 179912340,
+          "cells_1_to_4_received_datagram_bytes": 3707904,
+          "p95_cell_max_unselected_run_ms_last_second": 38
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -52044.0,
+          "cells_with_application_reception": -6,
+          "jain_index_of_raw_cell_rates": -0.6708747733421014,
+          "mean_of_reporting_beam_mean_app_delay_ms": 18.384998791009366,
+          "packet_weighted_mean_app_delay_ms": -19.787665711406817,
+          "packet_weighted_p95_app_delay_ms": 115.0910960000001,
+          "received_datagram_bytes": -8401920,
+          "mean_of_reporting_beam_mean_device_jitter_ms": -1.9343413696969698,
+          "time_average_total_debt_bits": 24710101.38613856,
+          "median_solver_us": 4.607,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 28268120,
+          "max_total_orbiter_llc_queue_bytes": 6626440,
+          "cells_1_to_4_received_datagram_bytes": -2289664,
+          "p95_cell_max_unselected_run_ms_last_second": 962
+        }
+      },
+      {
+        "run": 3,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 400161.0,
+          "cells_with_application_reception": 65,
+          "jain_index_of_raw_cell_rates": 0.2743944384444591,
+          "mean_of_reporting_beam_mean_app_delay_ms": 681.6657132374669,
+          "packet_weighted_mean_app_delay_ms": 653.5558879473508,
+          "packet_weighted_p95_app_delay_ms": 1072.4167069999999,
+          "received_datagram_bytes": 61197824,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.8546378,
+          "time_average_total_debt_bits": 807814198.4158416,
+          "median_solver_us": 7.241,
+          "cycles": 100,
+          "satellite_arrival_bits": 2475475200,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -235816.0,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1799604920,
+          "max_total_orbiter_llc_queue_bytes": 183918035,
+          "cells_1_to_4_received_datagram_bytes": 1612288,
+          "p95_cell_max_unselected_run_ms_last_second": 1000
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 444214.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.9981111953042472,
+          "mean_of_reporting_beam_mean_app_delay_ms": 674.6476874269363,
+          "packet_weighted_mean_app_delay_ms": 674.2903572347241,
+          "packet_weighted_p95_app_delay_ms": 979.5585599999999,
+          "received_datagram_bytes": 68357120,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.849961111111111,
+          "time_average_total_debt_bits": 784791089.5049505,
+          "median_solver_us": 2.664,
+          "cycles": 100,
+          "satellite_arrival_bits": 2475475200,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -235816.0,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1773237600,
+          "max_total_orbiter_llc_queue_bytes": 178015860,
+          "cells_1_to_4_received_datagram_bytes": 3656192,
+          "p95_cell_max_unselected_run_ms_last_second": 38
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -44053.0,
+          "cells_with_application_reception": -7,
+          "jain_index_of_raw_cell_rates": -0.7237167568597881,
+          "mean_of_reporting_beam_mean_app_delay_ms": 7.018025810530617,
+          "packet_weighted_mean_app_delay_ms": -20.73446928737326,
+          "packet_weighted_p95_app_delay_ms": 92.85814699999992,
+          "received_datagram_bytes": -7159296,
+          "mean_of_reporting_beam_mean_device_jitter_ms": -1.995323311111111,
+          "time_average_total_debt_bits": 23023108.910891056,
+          "median_solver_us": 4.577,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 26367320,
+          "max_total_orbiter_llc_queue_bytes": 5902175,
+          "cells_1_to_4_received_datagram_bytes": -2043904,
+          "p95_cell_max_unselected_run_ms_last_second": 962
+        }
+      },
+      {
+        "run": 4,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 387539.0,
+          "cells_with_application_reception": 66,
+          "jain_index_of_raw_cell_rates": 0.3365015053675656,
+          "mean_of_reporting_beam_mean_app_delay_ms": 667.6610688830738,
+          "packet_weighted_mean_app_delay_ms": 656.0143274255914,
+          "packet_weighted_p95_app_delay_ms": 1039.281252,
+          "received_datagram_bytes": 59224064,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.7634296363636364,
+          "time_average_total_debt_bits": 795450657.8217822,
+          "median_solver_us": 7.278,
+          "cycles": 100,
+          "satellite_arrival_bits": 2415548160,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -227492.80000000002,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1742684600,
+          "max_total_orbiter_llc_queue_bytes": 174384755,
+          "cells_1_to_4_received_datagram_bytes": 5544960,
+          "p95_cell_max_unselected_run_ms_last_second": 1000
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 445282.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.9982462557798685,
+          "mean_of_reporting_beam_mean_app_delay_ms": 669.4881410462896,
+          "packet_weighted_mean_app_delay_ms": 668.8125470042673,
+          "packet_weighted_p95_app_delay_ms": 952.7452280000001,
+          "received_datagram_bytes": 68147200,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.7440358333333337,
+          "time_average_total_debt_bits": 772057953.6633663,
+          "median_solver_us": 2.898,
+          "cycles": 100,
+          "satellite_arrival_bits": 2415548160,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -227492.80000000002,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1715751360,
+          "max_total_orbiter_llc_queue_bytes": 170176680,
+          "cells_1_to_4_received_datagram_bytes": 3615232,
+          "p95_cell_max_unselected_run_ms_last_second": 38
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -57743.0,
+          "cells_with_application_reception": -6,
+          "jain_index_of_raw_cell_rates": -0.6617447504123029,
+          "mean_of_reporting_beam_mean_app_delay_ms": -1.827072163215803,
+          "packet_weighted_mean_app_delay_ms": -12.798219578675912,
+          "packet_weighted_p95_app_delay_ms": 86.53602399999988,
+          "received_datagram_bytes": -8923136,
+          "mean_of_reporting_beam_mean_device_jitter_ms": -1.9806061969696973,
+          "time_average_total_debt_bits": 23392704.158415914,
+          "median_solver_us": 4.379999999999999,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 26933240,
+          "max_total_orbiter_llc_queue_bytes": 4208075,
+          "cells_1_to_4_received_datagram_bytes": 1929728,
+          "p95_cell_max_unselected_run_ms_last_second": 962
+        }
+      },
+      {
+        "run": 5,
+        "sampled_source_traffic_agrees": true,
+        "satellite_arrival_series_agrees": true,
+        "deficit": {
+          "sum_application_rate_kbps": 400785.0,
+          "cells_with_application_reception": 63,
+          "jain_index_of_raw_cell_rates": 0.2867654767865045,
+          "mean_of_reporting_beam_mean_app_delay_ms": 685.4781782247231,
+          "packet_weighted_mean_app_delay_ms": 648.1586571743209,
+          "packet_weighted_p95_app_delay_ms": 1074.8119590000001,
+          "received_datagram_bytes": 61138944,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 1.8219759682539682,
+          "time_average_total_debt_bits": 844154506.5346534,
+          "median_solver_us": 7.288,
+          "cycles": 100,
+          "satellite_arrival_bits": 2509611840,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -240557.20000000004,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1836782560,
+          "max_total_orbiter_llc_queue_bytes": 187185610,
+          "cells_1_to_4_received_datagram_bytes": 3160064,
+          "p95_cell_max_unselected_run_ms_last_second": 1000
+        },
+        "carrier_rr": {
+          "sum_application_rate_kbps": 445320.0,
+          "cells_with_application_reception": 72,
+          "jain_index_of_raw_cell_rates": 0.9982367902948224,
+          "mean_of_reporting_beam_mean_app_delay_ms": 672.3173258911494,
+          "packet_weighted_mean_app_delay_ms": 671.97531623566,
+          "packet_weighted_p95_app_delay_ms": 955.395827,
+          "received_datagram_bytes": 68248576,
+          "mean_of_reporting_beam_mean_device_jitter_ms": 3.6279665277777777,
+          "time_average_total_debt_bits": 819687707.3267326,
+          "median_solver_us": 2.596,
+          "cycles": 100,
+          "satellite_arrival_bits": 2509611840,
+          "empirical_mean_load_slack_bits_per_cell_cycle": -240557.20000000004,
+          "cycles_with_nonpositive_realized_slack": 90,
+          "final_total_debt_bits": 1808652960,
+          "max_total_orbiter_llc_queue_bytes": 181247220,
+          "cells_1_to_4_received_datagram_bytes": 3585024,
+          "p95_cell_max_unselected_run_ms_last_second": 38
+        },
+        "deficit_minus_carrier_rr": {
+          "sum_application_rate_kbps": -44535.0,
+          "cells_with_application_reception": -9,
+          "jain_index_of_raw_cell_rates": -0.7114713135083179,
+          "mean_of_reporting_beam_mean_app_delay_ms": 13.160852333573757,
+          "packet_weighted_mean_app_delay_ms": -23.816659061339124,
+          "packet_weighted_p95_app_delay_ms": 119.41613200000006,
+          "received_datagram_bytes": -7109632,
+          "mean_of_reporting_beam_mean_device_jitter_ms": -1.8059905595238095,
+          "time_average_total_debt_bits": 24466799.20792079,
+          "median_solver_us": 4.692,
+          "cycles": 0,
+          "satellite_arrival_bits": 0,
+          "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+          "cycles_with_nonpositive_realized_slack": 0,
+          "final_total_debt_bits": 28129600,
+          "max_total_orbiter_llc_queue_bytes": 5938390,
+          "cells_1_to_4_received_datagram_bytes": -424960,
+          "p95_cell_max_unselected_run_ms_last_second": 962
+        }
+      }
+    ],
+    "paired_difference_median": {
+      "sum_application_rate_kbps": -52044.0,
+      "cells_with_application_reception": -6,
+      "jain_index_of_raw_cell_rates": -0.6708747733421014,
+      "mean_of_reporting_beam_mean_app_delay_ms": 7.018025810530617,
+      "packet_weighted_mean_app_delay_ms": -20.73446928737326,
+      "packet_weighted_p95_app_delay_ms": 95.11683500000004,
+      "received_datagram_bytes": -8401920,
+      "mean_of_reporting_beam_mean_device_jitter_ms": -1.9716151977611938,
+      "time_average_total_debt_bits": 23818980.594059467,
+      "median_solver_us": 4.577,
+      "cycles": 0,
+      "satellite_arrival_bits": 0,
+      "empirical_mean_load_slack_bits_per_cell_cycle": 0.0,
+      "cycles_with_nonpositive_realized_slack": 0,
+      "final_total_debt_bits": 27210000,
+      "max_total_orbiter_llc_queue_bytes": 5902175,
+      "cells_1_to_4_received_datagram_bytes": -640000,
+      "p95_cell_max_unselected_run_ms_last_second": 962
+    },
+    "paired_difference_min_max": {
+      "sum_application_rate_kbps": [
+        -57743.0,
+        -44053.0
+      ],
+      "cells_with_application_reception": [
+        -9,
+        -5
+      ],
+      "jain_index_of_raw_cell_rates": [
+        -0.7237167568597881,
+        -0.6331208923624159
+      ],
+      "mean_of_reporting_beam_mean_app_delay_ms": [
+        -1.827072163215803,
+        18.384998791009366
+      ],
+      "packet_weighted_mean_app_delay_ms": [
+        -23.816659061339124,
+        -12.798219578675912
+      ],
+      "packet_weighted_p95_app_delay_ms": [
+        86.53602399999988,
+        119.41613200000006
+      ],
+      "received_datagram_bytes": [
+        -8930816,
+        -7109632
+      ],
+      "mean_of_reporting_beam_mean_device_jitter_ms": [
+        -1.995323311111111,
+        -1.8059905595238095
+      ],
+      "time_average_total_debt_bits": [
+        23023108.910891056,
+        24710101.38613856
+      ],
+      "median_solver_us": [
+        4.379999999999999,
+        4.692
+      ],
+      "cycles": [
+        0,
+        0
+      ],
+      "satellite_arrival_bits": [
+        0,
+        0
+      ],
+      "empirical_mean_load_slack_bits_per_cell_cycle": [
+        0.0,
+        0.0
+      ],
+      "cycles_with_nonpositive_realized_slack": [
+        0,
+        0
+      ],
+      "final_total_debt_bits": [
+        26367320,
+        28268120
+      ],
+      "max_total_orbiter_llc_queue_bytes": [
+        3308260,
+        6626440
+      ],
+      "cells_1_to_4_received_datagram_bytes": [
+        -2289664,
+        1929728
+      ],
+      "p95_cell_max_unselected_run_ms_last_second": [
+        962,
+        962
+      ]
+    }
+  }
+}

@@ -87,3 +87,7 @@ The current journal and path manifest were synchronized back to ThinkPad after p
 The owner explicitly approved merging the validated reorganization. [PR 3](https://github.com/Cooperyichen/beam-hopping-matching-experiments/pull/3) was merged into `main` as `fc0007faca42cfac63868a1c2a7ae93337b75909`. The exact approved head was `3ff4ef56ef7b19e5aca8a330103dacf89a58af77`, with 59 passing local tests and the preservation checks documented above. No conflicting changes or failing GitHub checks were present; no GitHub Actions result is claimed.
 
 Collaborators can now use the default repository homepage rather than a topic branch link. Existing published branches were retained. This follow-up updates only the shared journal and its migration-manifest hash; it introduces no source, model or result change. The dedicated ThinkPad checkout is synchronized to the merged main branch. The earlier statement that PR 3 was pending review is superseded by this integration record.
+
+## 2026-12-10 Research SNS3 integration
+
+Integrated the complete satellite source delta from collaborator 34c9c50 through research 871e7cb under src/sns3. Added portable launchers, the compatibility fixture, audit scripts and recorded summaries. Replayed the new comparison entry with the compiled research snapshot, verified source hashes and recovered 2128 and 2147 application datagrams at cell 1 with carrier groups 1 and 2 respectively. The guide docs/sns3.md records the configuration and limits. A fresh network bootstrap remains untested.

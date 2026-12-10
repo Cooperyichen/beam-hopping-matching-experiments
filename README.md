@@ -2,6 +2,10 @@
 
 Reusable matching, forecasting and scheduling code for satellite resource allocation.
 
+## Run the satellite simulator
+
+The [Research SNS3 guide](docs/sns3.md) provides a fixed group control and a global carrier assignment example with eight cells. The simulator has a separate C++ build. The Python quickstart below runs independently.
+
 ## Find the right module
 
 | Task | Implementation | Guide |
@@ -12,6 +16,7 @@ Reusable matching, forecasting and scheduling code for satellite resource alloca
 | Matching with service checks and repair | [Hybrid planner](src/synthetic_traffic_validation/revision_code/revision.py) | [Strategies](docs/strategies.md) |
 | Persistent virtual deficit scheduling | [Deficit controller](src/synthetic_traffic_validation/deficit_matching.py) | [Reuse contract](docs/deficit.md) |
 | Earlier online scheduling and reinforcement learning prototypes | [Scheduling](src/beam_hopping/scheduling/) and [learning](src/beam_hopping/learning/) | [Experiments](docs/experiments.md) |
+| Packet simulation and carrier assignment | [SNS3 source](src/sns3/) | [Build and replay](docs/sns3.md) |
 | Recorded tables and figures | [Results](results/README.md) | [Validation](docs/validation.md) |
 
 ## Start here
